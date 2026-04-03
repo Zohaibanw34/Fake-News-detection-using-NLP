@@ -1,0 +1,6 @@
+{
+  "profile": "default",
+  "model_version": "isot-nlp-tfidf-lr-2.0",
+  "description": "ISOT-style US/English news (True.csv / Fake.csv).",
+  "preprocess": "lower_ws"
+}

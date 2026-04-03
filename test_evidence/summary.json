@@ -1,0 +1,47 @@
+{
+  "project": "Fake News Detection using NLP (monorepo root + Laravel + FastAPI)",
+  "evidence_generated_at": "2026-04-03T12:00:00.000000Z",
+  "purpose": "Committed record of automated tests executed on this system. Raw console output is in python_last_run.txt and laravel_last_run.txt in this folder.",
+  "commands_to_reproduce": {
+    "python_from_repo_root": "python -m unittest discover -s tests -v",
+    "laravel_from_fake_news_laravel": "php vendor/bin/phpunit --testdox --colors=always",
+    "all_powershell": ".\\run_all_tests.ps1"
+  },
+  "python": {
+    "runner": "unittest",
+    "last_run_outcome": "OK",
+    "tests_total": 9,
+    "duration_seconds_approx": 5,
+    "tests": [
+      { "class": "TestNlpUtil", "method": "test_preprocess_default_lowercases" },
+      { "class": "TestNlpUtil", "method": "test_combine_order_subject_title_body" },
+      { "class": "TestNlpUtil", "method": "test_pakistan_profile_nfkc" },
+      { "class": "TestModelArtifacts", "method": "test_pickles_load" },
+      { "class": "TestFastAPI", "method": "test_health" },
+      { "class": "TestFastAPI", "method": "test_model_info" },
+      { "class": "TestFastAPI", "method": "test_predict_long_body" },
+      { "class": "TestFastAPI", "method": "test_predict_empty_after_preprocess_400" },
+      { "class": "TestModelMeta", "method": "test_meta_json_if_present" }
+    ],
+    "source_file": "tests/test_system.py",
+    "artifacts_verified": ["model.pkl", "vectorizer.pkl", "model_meta.json"]
+  },
+  "laravel": {
+    "runner": "PHPUnit 11",
+    "last_run_outcome": "OK",
+    "tests_total": 8,
+    "assertions_total": 23,
+    "tests": [
+      { "class": "Tests\\Feature\\ExampleTest", "method": "test_the_application_returns_a_successful_response" },
+      { "class": "Tests\\Unit\\ExampleTest", "method": "test_that_true_is_true" },
+      { "class": "Tests\\Feature\\FakeNewsDetectionTest", "method": "test_home_page_loads" },
+      { "class": "Tests\\Feature\\FakeNewsDetectionTest", "method": "test_predict_rejects_insufficient_words" },
+      { "class": "Tests\\Feature\\FakeNewsDetectionTest", "method": "test_predict_persists_row_when_nlp_api_succeeds" },
+      { "class": "Tests\\Feature\\FakeNewsDetectionTest", "method": "test_ml_status_proxies_health" },
+      { "class": "Tests\\Feature\\FakeNewsDetectionTest", "method": "test_prediction_export_stream" },
+      { "class": "Tests\\Feature\\TestEvidencePageTest", "method": "test_test_evidence_page_loads_and_shows_committed_data" }
+    ],
+    "source_dir": "fake-news-laravel/tests"
+  },
+  "sample_data_for_manual_ui_checks": "../data/testing/verified_sample_articles.json"
+}

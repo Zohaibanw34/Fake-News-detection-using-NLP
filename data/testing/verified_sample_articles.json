@@ -1,0 +1,38 @@
+{
+  "description": "Sample texts tied to automated tests or recommended manual checks in the Laravel UI. Paste headline/subject/body into the classifier (body must meet the ~35+ word app rule where noted).",
+  "generated_at": "2026-04-03",
+  "items": [
+    {
+      "id": "laravel-persist-mock-headline",
+      "used_in": "fake-news-laravel/tests/Feature/FakeNewsDetectionTest.php — test_predict_persists_row_when_nlp_api_succeeds",
+      "purpose": "Example headline/subject paired with 40-token body used when the NLP API is mocked.",
+      "headline": "Karachi: metro bus schedule update",
+      "subject": "city",
+      "news_text": "word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12 word13 word14 word15 word16 word17 word18 word19 word20 word21 word22 word23 word24 word25 word26 word27 word28 word29 word30 word31 word32 word33 word34 word35 word36 word37 word38 word39 word40"
+    },
+    {
+      "id": "python-api-synthetic-45-tokens",
+      "used_in": "tests/test_system.py — TestFastAPI.test_predict_long_body",
+      "purpose": "Minimum-style article body sent to POST /predict in API tests (requires trained model files).",
+      "headline": "Headline",
+      "subject": "",
+      "news_text": "w0 w1 w2 w3 w4 w5 w6 w7 w8 w9 w10 w11 w12 w13 w14 w15 w16 w17 w18 w19 w20 w21 w22 w23 w24 w25 w26 w27 w28 w29 w30 w31 w32 w33 w34 w35 w36 w37 w38 w39 w40 w41 w42 w43 w44"
+    },
+    {
+      "id": "laravel-short-text-rejection",
+      "used_in": "fake-news-laravel/tests/Feature/FakeNewsDetectionTest.php — test_predict_rejects_insufficient_words",
+      "purpose": "Too few words; Laravel should redirect with an error (not call NLP until length rule passes).",
+      "headline": "",
+      "subject": "",
+      "news_text": "only six words here for testing now"
+    },
+    {
+      "id": "manual-neutral-news-style",
+      "used_in": "Manual UI smoke test (not asserted in CI)",
+      "purpose": "English news-style paragraph with enough tokens for TF–IDF; label depends on your trained model.",
+      "headline": "City council approves budget for public transit expansion",
+      "subject": "local",
+      "news_text": "The city council voted Tuesday evening to approve a revised capital plan that directs additional funds toward bus lane upgrades and station accessibility projects. Officials said the measures would roll out in phases over the next three fiscal years, pending federal matching grants. Residents who spoke during the hearing raised questions about timelines and construction disruption on major arteries. Staff promised a series of community meetings before ground is broken on the largest segment of the corridor work."
+    }
+  ]
+}

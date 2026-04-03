@@ -1,0 +1,26 @@
+﻿PHPUnit 11.5.55 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.2.12
+Configuration: C:\New folder\fake-news-laravel\phpunit.xml
+
+........                                                            8 / 8 (100%)
+
+Time: 00:01.015, Memory: 44.00 MB
+
+Evidence Page (Tests\Feature\EvidencePage)
+ Γ£ö Test evidence page loads and shows committed data
+
+Example (Tests\Feature\Example)
+ Γ£ö The application returns a successful response
+
+Example (Tests\Unit\Example)
+ Γ£ö That true is true
+
+Fake News Detection (Tests\Feature\FakeNewsDetection)
+ Γ£ö Home page loads
+ Γ£ö Predict rejects insufficient words
+ Γ£ö Predict persists row when nlp api succeeds
+ Γ£ö Ml status proxies health
+ Γ£ö Prediction export stream
+
+OK (8 tests, 23 assertions)

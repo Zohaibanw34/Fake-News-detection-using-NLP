@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Trained artifacts (regenerate with train_model.py)
+model.pkl
+vectorizer.pkl
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large ISOT CSVs (each ~50–60MB; exceeds GitHub’s 100MB limit if both grow — use Git LFS or download; see data/README.md)
+data/True.csv
+data/Fake.csv
